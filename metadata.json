@@ -1,0 +1,6 @@
+{
+  "name": "Backtest of FNC",
+  "description": "Professional stock trading backtest tracker for Swing and Trading strategies with real-time win rate analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
